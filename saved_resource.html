@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!-- saved from url=(0012)about:srcdoc -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://go.junior-it.uz/style.css">
+  <style>nav{
+  background-color: rgb(6, 41, 86);
+  color: azure;
+display: flex;
+gap: 67px;
+align-items: center;
+justify-content: center;
+margin: 5px;
+padding: 3px;
+border-radius:10px ;
+width: 100%;
+}
+.buy{
+  border: 2px solid silver;
+  color: silver;
+}
+img{
+  width: 100%;
+  border: 5px solid rgb(6, 41, 86);
+  display: flex;
+  border-radius: 20px;
+}
+.card{
+  border: 3px solid black;
+  width: 300px;
+  box-shadow: 8px 6px 5px 7px black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.apple{
+  width: 100%;
+}
+button{
+  background-color: rgb(6, 41, 86);
+border-radius: 5px;
+border: none;
+}
+footer{
+  background-color: rgb(6, 41, 86);
+color: silver;
+display: flex;
+justify-content: center;
+height: 30px;
+border-radius: 10px;
+}</style>
+    <script>
+      ['log', 'warn', 'error', 'info'].forEach(function(level) {
+        var original = console[level];
+        console[level] = function() {
+          parent.postMessage({
+            type: 'junior-console',
+            level: level,
+            message: Array.from(arguments).map(String).join(' ')
+          }, '*');
+          original.apply(console, arguments);
+        };
+      });
+      window.addEventListener('error', function(event) {
+        parent.postMessage({
+          type: 'junior-console',
+          level: 'error',
+          message: event.message
+        }, '*');
+      });
+    </script>
+  </head>
+  <body>
+    <nav>
+      <a href="https://go.junior-it.uz/compiler-web#">mackboock's</a>
+      <a href="https://go.junior-it.uz/compiler-web#">iPhone's</a>
+      <a href="https://go.junior-it.uz/compiler-web#">ipad's</a>
+<a href="https://go.junior-it.uz/compiler-web#">airpods'es</a>
+      <button class="buy">Buy-Shop</button>
+</nav>
+<header>
+  <img src="https://avatars.mds.yandex.net/i?id=e847da23719c7c8f6d8de6c1e4e2705c3089bef3-11386386-images-thumbs&amp;n=13">
+</header>
+<main>
+  <section>
+    <img src="https://i.pinimg.com/originals/89/f5/02/89f50236fb96403a0b44caa0bfd528d4.jpg">
+    <p>iPhone — Apple iPhone smartfonlar seriyasi bo‘lib, Apple tomonidan ishlab chiqilgan. Birinchi iPhone 2007-yil 9-yanvarda Steve Jobs tomonidan taqdim etilgan va 2007-yil 29-iyunda sotuvga chiqarilgan.
+
+iPhone o‘zining zamonaviy dizayni, kuchli protsessori, yuqori sifatli kamerasi va xavfsizlik tizimi bilan mashhur. U iOS operatsion tizimida ishlaydi. Foydalanuvchilar App Store orqali millionlab ilovalarni yuklab olishlari mumkin.
+
+iPhone qurilmalari muntazam ravishda yangi funksiyalar bilan yangilanadi. Ular Face ID, yuqori aniqlikdagi displey, 5G tarmog‘ini qo‘llab-quvvatlash va professional darajadagi foto hamda video olish imkoniyatlariga ega. Shu sababli iPhone dunyodagi eng ommabop smartfonlardan biri hisoblanadi.</p>
+  </section>
+</main>
+<div class="card">
+  <div>
+    <img src="https://i.pinimg.com/originals/d3/8a/0f/d38a0f2213245c2c7391117cf2e0c1e6.jpg" class="apple">
+    <p>Apple companyasi asoschisi Step Jops</p>
+    <button>More Facts</button>
+  </div>
+</div>
+<div class="card">
+  <div>
+     <img src="https://mobilaser.kz/wp-content/uploads/2021/10/jobs.jpg" class="apple">
+    <p>2007.01.09 tqdimoq bulgan</p>
+    <button>More Facts</button>
+  </div>
+</div>
+<main>
+  <section>
+<img src="https://avatars.mds.yandex.net/i?id=f681dcf95ac37d11ba9f1b6dbd95cef07c28dd487f361212-12496215-images-thumbs&amp;n=13">
+<p>iPhone qurilmalari muntazam ravishda yangi funksiyalar bilan yangilanadi. Ular Face ID, yuqori aniqlikdagi displey, 5G tarmog‘ini qo‘llab-quvvatlash va professional darajadagi foto hamda video olish imkoniyatlariga ega. Shu sababli iPhone dunyodagi eng ommabop smartfonlardan biri hisoblanadi</p>
+  </section>
+  <section>
+<img src="https://www.notebookcheck-ru.com/fileadmin/Notebooks/News/_nc4/M4-MacBook-Pro.jpg">
+<p>MacBook M4 — Apple tomonidan ishlab chiqilgan zamonaviy noutbuk bo‘lib, u yangi M4 chip bilan jihozlangan. Bu chip juda tez ishlaydi va kam energiya sarflaydi. MacBook M4 asosan o‘qish, ish, dasturlash va dizayn kabi vazifalar uchun juda qulay hisoblanadi. Uning ekran sifati yuqori, batareyasi esa uzoq vaqt ishlashga yetadi. Eng katta afzalliklaridan biri — u yengil, yupqa va jim ishlaydi. Shu sababli MacBook M4 hozirgi kunda eng kuchli va qulay noutbuklardan biri hisoblanadi.
+</p>
+  </section>
+  <footer>
+    <p>Sizni Apple companyasi bilan quldan kelgancha tanishtirdik!</p>
+  </footer>
+</main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script>console.log("Hello Junior");
+</script>
+</body></html>
